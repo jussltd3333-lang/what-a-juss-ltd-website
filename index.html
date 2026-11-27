@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="WHAT A JUSS LTD is a UK-based mobile app publisher. Contact our team for app support and business enquiries.">
+  <meta name="theme-color" content="#101827">
+  <title>WHAT A JUSS LTD | Mobile App Publisher</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #152238;
+      --muted: #65738a;
+      --blue: #315fe8;
+      --blue-dark: #2449bd;
+      --line: #e5eaf2;
+      --surface: #ffffff;
+      --soft: #f4f7fc;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--surface);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--line); background: rgba(255,255,255,.94); }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 750; letter-spacing: -.025em; }
+    .brand-mark { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 12px; color: #fff; background: linear-gradient(145deg, #4778ff, #294ecb); font-size: 17px; box-shadow: 0 7px 18px #315fe82c; }
+    .nav a.contact-link { color: var(--blue-dark); font-weight: 650; text-decoration: none; }
+    .hero { padding: 100px 0 92px; background: radial-gradient(ellipse at 85% 12%, #dfe9ff 0, transparent 36%), linear-gradient(180deg, #f7f9ff 0%, #fff 92%); }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--blue-dark); background: #eaf0ff; border: 1px solid #dce6ff; border-radius: 999px; padding: 7px 13px; font-size: 13px; font-weight: 700; letter-spacing: .02em; }
+    .eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #315fe8; }
+    h1 { max-width: 760px; margin: 23px 0 17px; font-size: clamp(42px, 7vw, 72px); line-height: 1.06; letter-spacing: -.055em; }
+    .hero p { max-width: 650px; margin: 0; color: var(--muted); font-size: clamp(17px, 2vw, 20px); }
+    .actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 31px; }
+    .button { display: inline-flex; justify-content: center; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 12px; background: var(--blue); color: white; font-weight: 700; text-decoration: none; box-shadow: 0 8px 20px #315fe82b; transition: background .2s, transform .2s; }
+    .button:hover { background: var(--blue-dark); transform: translateY(-1px); }
+    .button.secondary { color: var(--ink); background: #fff; border: 1px solid var(--line); box-shadow: none; }
+    section { padding: 76px 0; }
+    .section-kicker { margin: 0 0 9px; color: var(--blue-dark); font-size: 13px; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+    h2 { margin: 0 0 16px; font-size: clamp(30px, 4vw, 42px); line-height: 1.16; letter-spacing: -.04em; }
+    .section-intro { max-width: 680px; margin: 0; color: var(--muted); font-size: 17px; }
+    .about-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 54px; align-items: center; }
+    .info-card { padding: 25px; border: 1px solid var(--line); border-radius: 18px; background: var(--soft); }
+    .info-card h3 { margin: 0 0 12px; font-size: 17px; }
+    .info-card p { margin: 0; color: var(--muted); }
+    .apps { background: var(--soft); }
+    .app-card { display: flex; align-items: flex-start; gap: 18px; max-width: 720px; margin-top: 30px; padding: 25px; border: 1px solid var(--line); border-radius: 18px; background: #fff; }
+    .app-icon { flex: 0 0 50px; width: 50px; height: 50px; display: grid; place-items: center; border-radius: 15px; color: var(--blue-dark); background: #eaf0ff; font-size: 22px; }
+    .app-card h3 { margin: 1px 0 6px; font-size: 18px; }
+    .app-card p { margin: 0; color: var(--muted); }
+    .contact { padding: 78px 0; }
+    .contact-panel { display: flex; justify-content: space-between; align-items: center; gap: 30px; padding: 34px; border-radius: 22px; color: #fff; background: linear-gradient(120deg, #162642, #243e76); }
+    .contact-panel .section-kicker { color: #a9c0ff; }
+    .contact-panel h2 { margin-bottom: 8px; }
+    .contact-panel p { margin: 0; color: #d0d9ec; }
+    .contact-panel .button { flex: 0 0 auto; color: var(--ink); background: white; box-shadow: none; }
+    footer { border-top: 1px solid var(--line); padding: 24px 0; color: var(--muted); font-size: 14px; }
+    .footer-row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    footer a { color: var(--blue-dark); text-decoration: none; }
+    @media (max-width: 700px) {
+      .wrap { width: min(100% - 32px, 1080px); }
+      .hero { padding: 72px 0 68px; }
+      section, .contact { padding: 58px 0; }
+      .about-grid { grid-template-columns: 1fr; gap: 25px; }
+      .contact-panel { align-items: flex-start; flex-direction: column; padding: 27px; }
+      .nav { min-height: 68px; }
+      .brand { font-size: 14px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="WHAT A JUSS LTD home">
+        <span class="brand-mark" aria-hidden="true">WJ</span>
+        <span>WHAT A JUSS LTD</span>
+      </a>
+      <a class="contact-link" href="mailto:jussltd3333@gmail.com">Contact us</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <span class="eyebrow">UK-based mobile app publisher</span>
+        <h1>Useful apps,<br>made for everyday life.</h1>
+        <p>WHAT A JUSS LTD develops and publishes mobile applications, with a focus on clear experiences and practical tools for people around the world.</p>
+        <div class="actions">
+          <a class="button" href="#apps">Explore our apps</a>
+          <a class="button secondary" href="mailto:jussltd3333@gmail.com">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <div>
+          <p class="section-kicker">About the company</p>
+          <h2>Built around helpful mobile experiences.</h2>
+          <p class="section-intro">WHAT A JUSS LTD is a UK-based company that creates and publishes mobile apps. We aim to make our apps straightforward to use and useful in everyday situations.</p>
+        </div>
+        <aside class="info-card">
+          <h3>Company information</h3>
+          <p><strong>Legal name:</strong> WHAT A JUSS LTD<br><strong>Location:</strong> United Kingdom<br><strong>Email:</strong> <a href="mailto:jussltd3333@gmail.com">jussltd3333@gmail.com</a></p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="apps" id="apps">
+      <div class="wrap">
+        <p class="section-kicker">Our apps</p>
+        <h2>Discover our mobile apps.</h2>
+        <p class="section-intro">We publish Android applications on Google Play. Visit an app's Google Play listing for its current features, support details and policies.</p>
+        <article class="app-card">
+          <div class="app-icon" aria-hidden="true">↗</div>
+          <div>
+            <h3>Google Play</h3>
+            <p>Search for “WHAT A JUSS LTD” on Google Play to see the apps published under our company name.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-panel">
+        <div>
+          <p class="section-kicker">Contact</p>
+          <h2>Need help with one of our apps?</h2>
+          <p>For app support or business enquiries, email our team.</p>
+        </div>
+        <a class="button" href="mailto:jussltd3333@gmail.com">jussltd3333@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <span>© <span id="year">2026</span> WHAT A JUSS LTD</span>
+      <a href="mailto:jussltd3333@gmail.com">jussltd3333@gmail.com</a>
+    </div>
+  </footer>
+</body>
+</html>
